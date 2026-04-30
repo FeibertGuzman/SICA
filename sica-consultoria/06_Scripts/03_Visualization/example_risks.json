@@ -1,0 +1,137 @@
+[
+  {
+    "id": "R-001",
+    "name": "Ransomware en servidores Windows desactualizados",
+    "probability": 4,
+    "impact": 5,
+    "category": "Malware",
+    "owner": "IT Operations",
+    "value": 500000
+  },
+  {
+    "id": "R-002",
+    "name": "Data breach por SQL Injection en aplicacion web",
+    "probability": 3,
+    "impact": 5,
+    "category": "Web Application",
+    "owner": "Application Security",
+    "value": 750000
+  },
+  {
+    "id": "R-003",
+    "name": "Phishing dirigido a ejecutivos (spear phishing)",
+    "probability": 4,
+    "impact": 4,
+    "category": "Social Engineering",
+    "owner": "Security Awareness",
+    "value": 250000
+  },
+  {
+    "id": "R-004",
+    "name": "Insider threat - acceso no autorizado a datos",
+    "probability": 2,
+    "impact": 4,
+    "category": "Insider Threat",
+    "owner": "HR Security",
+    "value": 300000
+  },
+  {
+    "id": "R-005",
+    "name": "DDoS attack a servicios publicos",
+    "probability": 3,
+    "impact": 3,
+    "category": "Network Security",
+    "owner": "Network Operations",
+    "value": 150000
+  },
+  {
+    "id": "R-006",
+    "name": "Perdida de dispositivos moviles con datos",
+    "probability": 3,
+    "impact": 3,
+    "category": "Physical Security",
+    "owner": "IT Operations",
+    "value": 100000
+  },
+  {
+    "id": "R-007",
+    "name": "Vulnerabilidad critica en sistema legacy",
+    "probability": 2,
+    "impact": 5,
+    "category": "Vulnerability Management",
+    "owner": "Vulnerability Management",
+    "value": 400000
+  },
+  {
+    "id": "R-008",
+    "name": "Supply chain compromise via terceros",
+    "probability": 2,
+    "impact": 4,
+    "category": "Supply Chain",
+    "owner": "Procurement",
+    "value": 350000
+  },
+  {
+    "id": "R-009",
+    "name": "Credential stuffing attack",
+    "probability": 4,
+    "impact": 3,
+    "category": "Authentication",
+    "owner": "Identity Security",
+    "value": 200000
+  },
+  {
+    "id": "R-010",
+    "name": "Misconfiguration cloud exposure",
+    "probability": 3,
+    "impact": 4,
+    "category": "Cloud Security",
+    "owner": "Cloud Operations",
+    "value": 280000
+  },
+  {
+    "id": "R-011",
+    "name": "Zero-day exploit en software critico",
+    "probability": 1,
+    "impact": 5,
+    "category": "Vulnerability Management",
+    "owner": "Threat Intelligence",
+    "value": 600000
+  },
+  {
+    "id": "R-012",
+    "name": "API security vulnerabilities",
+    "probability": 3,
+    "impact": 3,
+    "category": "API Security",
+    "owner": "Application Security",
+    "value": 180000
+  },
+  {
+    "id": "R-013",
+    "name": "Backup failure - imposibilidad de recuperacion",
+    "probability": 2,
+    "impact": 4,
+    "category": "Business Continuity",
+    "owner": "Backup Operations",
+    "value": 450000
+  },
+  {
+    "id": "R-014",
+    "name": "Wireless network unauthorized access",
+    "probability": 2,
+    "impact": 3,
+    "category": "Network Security",
+    "owner": "Network Operations",
+    "value": 120000
+  },
+  {
+    "id": "R-015",
+    "name": "Weak password policy enforcement",
+    "probability": 4,
+    "impact": 2,
+    "category": "Authentication",
+    "owner": "Identity Security",
+    "value": 80000
+  }
+]
